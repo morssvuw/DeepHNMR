@@ -57,8 +57,8 @@ These are the folders for experimental data from PROSPRE paper. Inside the mols 
 find the headings: >  <Original Empirical Shifts (ppm)>, >  <Corrected Empirical Shifts (ppm)>, >  <DFT networks Conf Averaged Shifts (ppm)>, and >  <DFT networks Conf Averaged Couplings (Hz)>
 which have shifts from original PROSPRE, and ours (if different mostly are same), and the DFT averaged results from 16 network DFT ensemble using all conformers (this was used during  empirical training), and the corresponding couplings respectively. 
 
-
 **Models**: This is where  trained model weights are. 
+
 ---
 
 ## packages and versions
