@@ -32,7 +32,7 @@ python getDFT.py \
 In a similar fashion run getExp.py to get empirical predictions. Note there are 4 nets here unlike 16 for DFT.
 
 ---
-##Description of folders
+### Description of folders
 
 **DFT_test_mols**: This has the sdfs for the mols used for DFT data testing. These structures are obtained from CASCADE data. The file has shifts appended as a property, readable by rdkit, which is also from CASCADE paper data. The file has couplings provided for SOME (~1/3) molecules produced by us using PC-j as in paper.
 
