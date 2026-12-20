@@ -71,5 +71,6 @@ which have shifts from original PROSPRE, and ours (if different mostly are same)
 * `torchvision` `0.21.0+cu124`
 * `xlsxwriter` `3.2.9`
 * `openpyxl` `3.1.5`
+* `matplotlib` `3.10.7`
                  
 
