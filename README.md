@@ -39,7 +39,7 @@ In a similar fashion run getExp.py to get empirical predictions. Note there are 
 
 **DFT_valid_mols**: This has the sdfs for the mols of validation set for DFT data. These structures are obtained from CASCADE data. The file has shifts appended as a property, readable by rdkit, which are also from CASCADE data. The file has couplings provided for SOME (~1/3) molecules produced by us using PC-j as in paper.
 
-**DFT_train_mols**: This has the sdfs for the mols of DFT training set. These structures are obtained from CASCADE data. The file has shifts appended as a property, readable by rdkit, which are also from CASCADE data. The file has couplings provided for SOME (~1/3) molecules produced by us using PC-j as in paper.
+**DFT_train_mols**: This has the sdfs for the mols of DFT training set. These structures are obtained from CASCADE data. The file has shifts appended as a property, readable by rdkit, which are also from CASCADE data. The file has couplings provided for SOME (~1/3) molecules produced by us using PC-j as in paper. File is compressed (zip) just unzip to access sdfs.
 
 **MF_test_mols**: This has the molecular force produced sdfs of the test set. These structures are also from CASCADE data. The file has shifts appended as a property, readable by rdkit, which are also from CASCADE data. The file has couplings provided for SOME (~1/3) molecules produced by us using PC-j as in paper. The shifts and couplings match the DFT_test_mols folder mols, only xyz of atoms differ
 
